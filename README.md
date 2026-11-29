@@ -13,6 +13,17 @@ camera mount shifts. This repo simulates that drift in ManiSkill 3 and measures 
 **Everything here is simulation.** The aging model is a set of stand-ins (see [section 2](#2-the-aging-model)),
 not measurements from a real worn arm.
 
+<p align="center">
+  <img src="docs/media/aging_side_by_side.gif" width="760"/>
+  <br/>
+  <em>One frozen policy lifting the cube on three simulated arms, 4 episodes each. Left: healthy arm (week 0),
+  lifts 4 of 4. Middle: arm 1 at week 8 (weak servos, friction, calibration and camera drift, no lag), lifts 4 of 4
+  (0.91 over 256 episodes in the timeline). Right: arm 0 at week 8, the same kinds of wear plus one step of control
+  lag, lifts 2 of 4 in this short clip (0.07 over 256 episodes in the timeline, so the clip is a lucky draw). The video policy is a retrained copy of
+  seed s1 with the same recipe (1.5 M steps). On 256 episodes it scores 0.98 on a healthy arm and 0.04 with one
+  step of lag, matching the s1 numbers below. Full video: <code>docs/media/aging_side_by_side.mp4</code>.</em>
+</p>
+
 > **Summary of results (all numbers measured, policy success over 256 to 512 episodes per point).**
 > * Three frozen Squint policies (3 seeds) lift the cube in **0.99** of episodes on the new arm.
 > * **One step (100 ms) of control lag drops success to 0.04.** A 5° calibration offset on three joints drops it
@@ -102,6 +113,7 @@ camera 6.
 | `02_timeline.py` | 20 arms × 9 weeks × 3 policies × 256 episodes, the daily check every week, week-8 attribution | 2 h |
 | `03_responses.py` | 5 responses on policy s1 for arms 0 to 9 | 1 h 50 min |
 | `05_analyze.py` | figures and `results/summary.md` (runs on a laptop) | seconds |
+| `06_video.py` | side-by-side video of one policy on a healthy arm and two week-8 arms | 2 min |
 
 **Daily check** (`aging/common.py: probe`). A scripted routine with no cube trials, about 5 seconds in simulation:
 
@@ -261,6 +273,7 @@ cd ../ArmAging
 export SQUINT_DIR=../squint
 bash run_all.sh 0            # GPU index; about 4.5 hours on one RTX 5000 Ada
 python scripts/05_analyze.py # figures and results/summary.md
+python scripts/06_video.py checkpoints/lift_s1.pt   # docs/media video
 ```
 
 ## 8. Repository structure
@@ -271,11 +284,12 @@ aging/
   common.py          env construction, policy loading, evaluation, the daily check
   schedules.py       random 8-week aging paths, restore-one-factor helper
   train_wrapper.py   runs Squint's trainer on the aged env
-scripts/             00 to 05, see section 3
+scripts/             00 to 06, see section 3
 results/
   sensitivity.json, max_levels.json, week0_check.json
   timeline/armNN.json   per week: aging state, daily check, success of 3 policies; week-8 attribution
   responses/armNN.json  per response: weekly success, fine-tunes, GPU minutes
   probe_threshold.json, summary.json, summary.md, log_*.txt
 docs/fig_*.png
+docs/media/                   video
 ```
