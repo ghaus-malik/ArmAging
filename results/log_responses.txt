@@ -1,0 +1,16 @@
+20:00:18 arm 0: none 0.401 recalibrate 0.394 refresh_2w 0.399 refresh_alarm 0.395 robust 0.647
+20:16:49 arm 1: none 0.916 recalibrate 0.954 refresh_2w 0.915 refresh_alarm 0.912 robust 0.946
+20:33:25 arm 2: none 0.782 recalibrate 0.765 refresh_2w 0.763 refresh_alarm 0.772 robust 0.891
+20:49:58 arm 3: none 0.580 recalibrate 0.724 refresh_2w 0.566 refresh_alarm 0.562 robust 0.941
+21:06:30 arm 4: none 0.802 recalibrate 0.758 refresh_2w 0.790 refresh_alarm 0.797 robust 0.931
+21:13:04 image alarm threshold 2.974
+21:24:50 arm 0: none 0.401 recalibrate 0.394 robust 0.647 refresh_2w 0.424 refresh_alarm 0.438
+21:32:23 arm 1: none 0.916 recalibrate 0.954 robust 0.946 refresh_2w 0.958 refresh_alarm 0.941
+21:43:04 arm 2: none 0.782 recalibrate 0.765 robust 0.891 refresh_2w 0.859 refresh_alarm 0.874
+21:52:41 arm 3: none 0.580 recalibrate 0.724 robust 0.941 refresh_2w 0.961 refresh_alarm 0.950
+22:03:19 arm 4: none 0.802 recalibrate 0.758 robust 0.931 refresh_2w 0.966 refresh_alarm 0.973
+22:14:16 arm 5: none 0.643 recalibrate 0.658 refresh_2w 0.646 refresh_alarm 0.642 robust 0.739
+22:27:26 arm 6: none 0.629 recalibrate 0.642 refresh_2w 0.643 refresh_alarm 0.589 robust 0.735
+22:39:37 arm 7: none 0.257 recalibrate 0.270 refresh_2w 0.215 refresh_alarm 0.219 robust 0.431
+22:50:50 arm 8: none 0.341 recalibrate 0.337 refresh_2w 0.326 refresh_alarm 0.325 robust 0.558
+23:02:57 arm 9: none 0.955 recalibrate 0.964 refresh_2w 0.973 refresh_alarm 0.945 robust 0.960

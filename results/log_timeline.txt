@@ -1,0 +1,201 @@
+17:43:45 week-0 probe: image noise floor 0.000, tracking 0.0036
+17:44:13 arm 0 week 0: success s1 0.99 s2 1.00 s3 0.99 | track 0.0036 lag 0 img 0.00
+17:44:39 arm 0 week 1: success s1 0.95 s2 0.95 s3 0.98 | track 0.0037 lag 0 img 8.32
+17:45:05 arm 0 week 2: success s1 0.52 s2 0.55 s3 0.47 | track 0.0037 lag 0 img 16.71
+17:45:32 arm 0 week 3: success s1 0.84 s2 0.82 s3 0.78 | track 0.0038 lag 0 img 12.39
+17:45:59 arm 0 week 4: success s1 0.07 s2 0.05 s3 0.07 | track 0.0038 lag 1 img 7.37
+17:46:26 arm 0 week 5: success s1 0.05 s2 0.02 s3 0.04 | track 0.0038 lag 1 img 12.22
+17:46:54 arm 0 week 6: success s1 0.04 s2 0.04 s3 0.08 | track 0.0039 lag 1 img 12.11
+17:47:21 arm 0 week 7: success s1 0.08 s2 0.04 s3 0.06 | track 0.0039 lag 1 img 14.24
+17:47:48 arm 0 week 8: success s1 0.07 s2 0.05 s3 0.06 | track 0.0041 lag 1 img 10.55
+17:49:54 arm 0 attribution done
+17:50:20 arm 1 week 0: success s1 0.99 s2 0.98 s3 0.99 | track 0.0036 lag 0 img 0.00
+17:50:46 arm 1 week 1: success s1 0.86 s2 0.98 s3 0.93 | track 0.0036 lag 0 img 2.78
+17:51:12 arm 1 week 2: success s1 0.85 s2 0.95 s3 0.88 | track 0.0037 lag 0 img 5.38
+17:51:38 arm 1 week 3: success s1 0.94 s2 0.97 s3 0.93 | track 0.0037 lag 0 img 5.19
+17:52:04 arm 1 week 4: success s1 0.94 s2 0.96 s3 0.96 | track 0.0038 lag 0 img 3.60
+17:52:30 arm 1 week 5: success s1 0.92 s2 0.95 s3 0.97 | track 0.0039 lag 0 img 4.64
+17:52:55 arm 1 week 6: success s1 0.93 s2 0.92 s3 0.96 | track 0.0039 lag 0 img 4.20
+17:53:21 arm 1 week 7: success s1 0.91 s2 0.95 s3 0.97 | track 0.0041 lag 0 img 2.71
+17:53:47 arm 1 week 8: success s1 0.91 s2 0.92 s3 0.92 | track 0.0043 lag 0 img 4.88
+17:55:46 arm 1 attribution done
+17:56:11 arm 2 week 0: success s1 1.00 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+17:56:37 arm 2 week 1: success s1 0.98 s2 0.98 s3 0.99 | track 0.0037 lag 0 img 2.71
+17:57:03 arm 2 week 2: success s1 0.98 s2 0.99 s3 0.99 | track 0.0038 lag 0 img 3.65
+17:57:29 arm 2 week 3: success s1 0.87 s2 0.93 s3 0.92 | track 0.0038 lag 0 img 7.43
+17:57:55 arm 2 week 4: success s1 0.86 s2 0.82 s3 0.93 | track 0.0038 lag 0 img 10.79
+17:58:22 arm 2 week 5: success s1 0.84 s2 0.89 s3 0.83 | track 0.0039 lag 0 img 10.49
+17:58:48 arm 2 week 6: success s1 0.70 s2 0.85 s3 0.86 | track 0.0039 lag 0 img 8.13
+17:59:14 arm 2 week 7: success s1 0.72 s2 0.81 s3 0.83 | track 0.0040 lag 0 img 9.53
+17:59:41 arm 2 week 8: success s1 0.07 s2 0.07 s3 0.15 | track 0.0040 lag 1 img 9.14
+18:01:46 arm 2 attribution done
+18:02:12 arm 3 week 0: success s1 0.99 s2 1.00 s3 0.99 | track 0.0036 lag 0 img 0.00
+18:02:37 arm 3 week 1: success s1 0.97 s2 0.98 s3 0.99 | track 0.0037 lag 0 img 3.21
+18:03:03 arm 3 week 2: success s1 0.84 s2 0.91 s3 0.84 | track 0.0037 lag 0 img 6.69
+18:03:29 arm 3 week 3: success s1 0.68 s2 0.86 s3 0.67 | track 0.0038 lag 0 img 6.72
+18:03:55 arm 3 week 4: success s1 0.50 s2 0.80 s3 0.62 | track 0.0038 lag 0 img 3.72
+18:04:21 arm 3 week 5: success s1 0.12 s2 0.46 s3 0.15 | track 0.0038 lag 0 img 7.16
+18:04:47 arm 3 week 6: success s1 0.41 s2 0.76 s3 0.43 | track 0.0039 lag 0 img 7.77
+18:05:13 arm 3 week 7: success s1 0.23 s2 0.47 s3 0.20 | track 0.0039 lag 0 img 10.24
+18:05:39 arm 3 week 8: success s1 0.47 s2 0.78 s3 0.48 | track 0.0039 lag 0 img 8.55
+18:07:38 arm 3 attribution done
+18:08:03 arm 4 week 0: success s1 0.99 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:08:29 arm 4 week 1: success s1 0.97 s2 0.99 s3 0.99 | track 0.0036 lag 0 img 2.94
+18:08:55 arm 4 week 2: success s1 0.98 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 5.59
+18:09:20 arm 4 week 3: success s1 0.98 s2 1.00 s3 0.99 | track 0.0037 lag 0 img 1.63
+18:09:46 arm 4 week 4: success s1 0.99 s2 1.00 s3 0.98 | track 0.0037 lag 0 img 5.50
+18:10:11 arm 4 week 5: success s1 0.76 s2 0.89 s3 0.76 | track 0.0037 lag 0 img 8.49
+18:10:37 arm 4 week 6: success s1 0.57 s2 0.77 s3 0.46 | track 0.0038 lag 0 img 10.87
+18:11:03 arm 4 week 7: success s1 0.57 s2 0.79 s3 0.62 | track 0.0038 lag 0 img 8.62
+18:11:28 arm 4 week 8: success s1 0.39 s2 0.69 s3 0.38 | track 0.0038 lag 0 img 9.89
+18:13:28 arm 4 attribution done
+18:13:53 arm 5 week 0: success s1 0.96 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:14:20 arm 5 week 1: success s1 0.95 s2 0.97 s3 0.97 | track 0.0036 lag 0 img 8.35
+18:14:46 arm 5 week 2: success s1 0.92 s2 0.95 s3 0.95 | track 0.0037 lag 0 img 9.39
+18:15:12 arm 5 week 3: success s1 0.98 s2 0.99 s3 0.98 | track 0.0037 lag 0 img 3.49
+18:15:38 arm 5 week 4: success s1 0.87 s2 0.98 s3 0.99 | track 0.0038 lag 0 img 6.39
+18:16:03 arm 5 week 5: success s1 0.98 s2 1.00 s3 0.99 | track 0.0038 lag 0 img 2.20
+18:16:30 arm 5 week 6: success s1 0.07 s2 0.02 s3 0.02 | track 0.0038 lag 1 img 4.52
+18:16:58 arm 5 week 7: success s1 0.04 s2 0.03 s3 0.04 | track 0.0038 lag 1 img 2.97
+18:17:25 arm 5 week 8: success s1 0.02 s2 0.02 s3 0.02 | track 0.0038 lag 1 img 5.00
+18:19:31 arm 5 attribution done
+18:19:56 arm 6 week 0: success s1 0.99 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:20:22 arm 6 week 1: success s1 0.96 s2 0.96 s3 0.98 | track 0.0036 lag 0 img 7.22
+18:20:48 arm 6 week 2: success s1 0.96 s2 0.98 s3 0.98 | track 0.0037 lag 0 img 8.62
+18:21:14 arm 6 week 3: success s1 0.92 s2 0.95 s3 0.96 | track 0.0037 lag 0 img 8.51
+18:21:40 arm 6 week 4: success s1 0.97 s2 0.99 s3 0.99 | track 0.0038 lag 0 img 6.62
+18:22:07 arm 6 week 5: success s1 0.82 s2 0.95 s3 0.89 | track 0.0038 lag 0 img 8.89
+18:22:33 arm 6 week 6: success s1 0.03 s2 0.01 s3 0.02 | track 0.0038 lag 1 img 17.60
+18:22:59 arm 6 week 7: success s1 0.01 s2 0.00 s3 0.00 | track 0.0039 lag 1 img 20.91
+18:23:26 arm 6 week 8: success s1 0.02 s2 0.01 s3 0.02 | track 0.0039 lag 1 img 15.76
+18:25:30 arm 6 attribution done
+18:25:56 arm 7 week 0: success s1 0.99 s2 1.00 s3 0.99 | track 0.0036 lag 0 img 0.00
+18:26:21 arm 7 week 1: success s1 0.93 s2 0.97 s3 0.95 | track 0.0037 lag 0 img 6.54
+18:26:48 arm 7 week 2: success s1 0.05 s2 0.05 s3 0.07 | track 0.0037 lag 1 img 3.99
+18:27:15 arm 7 week 3: success s1 0.08 s2 0.05 s3 0.05 | track 0.0037 lag 1 img 7.54
+18:27:42 arm 7 week 4: success s1 0.02 s2 0.04 s3 0.02 | track 0.0037 lag 1 img 10.27
+18:28:08 arm 7 week 5: success s1 0.06 s2 0.07 s3 0.05 | track 0.0038 lag 1 img 9.43
+18:28:34 arm 7 week 6: success s1 0.06 s2 0.04 s3 0.05 | track 0.0038 lag 1 img 8.73
+18:29:01 arm 7 week 7: success s1 0.05 s2 0.05 s3 0.07 | track 0.0038 lag 1 img 4.80
+18:29:27 arm 7 week 8: success s1 0.07 s2 0.05 s3 0.07 | track 0.0038 lag 1 img 6.16
+18:31:29 arm 7 attribution done
+18:31:55 arm 8 week 0: success s1 0.98 s2 1.00 s3 0.98 | track 0.0036 lag 0 img 0.00
+18:32:21 arm 8 week 1: success s1 0.95 s2 0.98 s3 0.98 | track 0.0036 lag 0 img 3.50
+18:32:48 arm 8 week 2: success s1 0.92 s2 0.95 s3 0.94 | track 0.0037 lag 0 img 4.84
+18:33:15 arm 8 week 3: success s1 0.02 s2 0.04 s3 0.03 | track 0.0036 lag 1 img 5.24
+18:33:42 arm 8 week 4: success s1 0.06 s2 0.04 s3 0.08 | track 0.0037 lag 1 img 5.24
+18:34:10 arm 8 week 5: success s1 0.05 s2 0.05 s3 0.05 | track 0.0037 lag 1 img 4.67
+18:34:38 arm 8 week 6: success s1 0.01 s2 0.04 s3 0.04 | track 0.0037 lag 1 img 6.15
+18:35:05 arm 8 week 7: success s1 0.04 s2 0.04 s3 0.02 | track 0.0038 lag 1 img 5.54
+18:35:33 arm 8 week 8: success s1 0.04 s2 0.04 s3 0.04 | track 0.0038 lag 1 img 5.84
+18:37:41 arm 8 attribution done
+18:38:07 arm 9 week 0: success s1 0.98 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:38:33 arm 9 week 1: success s1 0.99 s2 1.00 s3 0.99 | track 0.0036 lag 0 img 3.74
+18:38:58 arm 9 week 2: success s1 0.99 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 5.16
+18:39:24 arm 9 week 3: success s1 0.98 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 2.48
+18:39:50 arm 9 week 4: success s1 0.88 s2 0.96 s3 0.94 | track 0.0036 lag 0 img 7.28
+18:40:17 arm 9 week 5: success s1 0.93 s2 0.95 s3 0.95 | track 0.0037 lag 0 img 5.61
+18:40:43 arm 9 week 6: success s1 0.96 s2 0.98 s3 0.96 | track 0.0037 lag 0 img 4.90
+18:41:09 arm 9 week 7: success s1 0.90 s2 0.98 s3 0.95 | track 0.0037 lag 0 img 5.79
+18:41:35 arm 9 week 8: success s1 0.98 s2 0.99 s3 0.99 | track 0.0037 lag 0 img 3.65
+18:43:35 arm 9 attribution done
+18:44:01 arm 10 week 0: success s1 0.99 s2 1.00 s3 0.98 | track 0.0036 lag 0 img 0.00
+18:44:27 arm 10 week 1: success s1 0.96 s2 0.98 s3 0.98 | track 0.0037 lag 0 img 5.68
+18:44:54 arm 10 week 2: success s1 0.48 s2 0.64 s3 0.56 | track 0.0038 lag 0 img 14.32
+18:45:20 arm 10 week 3: success s1 0.01 s2 0.01 s3 0.02 | track 0.0037 lag 1 img 17.63
+18:45:47 arm 10 week 4: success s1 0.02 s2 0.02 s3 0.04 | track 0.0038 lag 1 img 15.76
+18:46:14 arm 10 week 5: success s1 0.02 s2 0.02 s3 0.04 | track 0.0038 lag 1 img 14.34
+18:46:41 arm 10 week 6: success s1 0.02 s2 0.02 s3 0.03 | track 0.0038 lag 1 img 13.04
+18:47:08 arm 10 week 7: success s1 0.03 s2 0.04 s3 0.06 | track 0.0038 lag 1 img 5.34
+18:47:35 arm 10 week 8: success s1 0.03 s2 0.04 s3 0.07 | track 0.0039 lag 1 img 1.10
+18:49:40 arm 10 attribution done
+18:50:06 arm 11 week 0: success s1 0.99 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:50:31 arm 11 week 1: success s1 0.45 s2 0.64 s3 0.62 | track 0.0036 lag 0 img 5.17
+18:50:57 arm 11 week 2: success s1 0.44 s2 0.49 s3 0.68 | track 0.0037 lag 0 img 5.04
+18:51:23 arm 11 week 3: success s1 0.13 s2 0.43 s3 0.48 | track 0.0037 lag 0 img 7.22
+18:51:49 arm 11 week 4: success s1 0.09 s2 0.23 s3 0.19 | track 0.0037 lag 0 img 6.13
+18:52:15 arm 11 week 5: success s1 0.43 s2 0.51 s3 0.48 | track 0.0038 lag 0 img 6.15
+18:52:41 arm 11 week 6: success s1 0.80 s2 0.88 s3 0.80 | track 0.0038 lag 0 img 5.25
+18:53:07 arm 11 week 7: success s1 0.70 s2 0.80 s3 0.75 | track 0.0039 lag 0 img 6.27
+18:53:33 arm 11 week 8: success s1 0.07 s2 0.05 s3 0.10 | track 0.0039 lag 1 img 6.07
+18:55:35 arm 11 attribution done
+18:56:01 arm 12 week 0: success s1 0.99 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 0.00
+18:56:28 arm 12 week 1: success s1 0.98 s2 0.94 s3 0.96 | track 0.0036 lag 0 img 11.21
+18:56:54 arm 12 week 2: success s1 0.70 s2 0.66 s3 0.79 | track 0.0037 lag 0 img 16.91
+18:57:21 arm 12 week 3: success s1 0.75 s2 0.62 s3 0.79 | track 0.0037 lag 0 img 17.00
+18:57:47 arm 12 week 4: success s1 0.82 s2 0.71 s3 0.88 | track 0.0037 lag 0 img 15.22
+18:58:14 arm 12 week 5: success s1 0.53 s2 0.53 s3 0.52 | track 0.0038 lag 0 img 18.00
+18:58:40 arm 12 week 6: success s1 0.14 s2 0.48 s3 0.10 | track 0.0038 lag 0 img 22.45
+18:59:07 arm 12 week 7: success s1 0.02 s2 0.00 s3 0.02 | track 0.0038 lag 1 img 20.12
+18:59:33 arm 12 week 8: success s1 0.00 s2 0.00 s3 0.01 | track 0.0039 lag 1 img 22.10
+19:01:36 arm 12 attribution done
+19:02:03 arm 13 week 0: success s1 0.99 s2 0.99 s3 1.00 | track 0.0036 lag 0 img 0.00
+19:02:29 arm 13 week 1: success s1 0.97 s2 0.98 s3 0.99 | track 0.0037 lag 0 img 3.50
+19:02:56 arm 13 week 2: success s1 0.98 s2 0.98 s3 0.99 | track 0.0038 lag 0 img 3.87
+19:03:22 arm 13 week 3: success s1 0.98 s2 0.98 s3 0.99 | track 0.0039 lag 0 img 4.64
+19:03:48 arm 13 week 4: success s1 0.97 s2 0.96 s3 0.93 | track 0.0039 lag 0 img 7.94
+19:04:15 arm 13 week 5: success s1 0.80 s2 0.79 s3 0.63 | track 0.0040 lag 0 img 11.91
+19:04:41 arm 13 week 6: success s1 0.84 s2 0.82 s3 0.66 | track 0.0041 lag 0 img 10.56
+19:05:07 arm 13 week 7: success s1 0.91 s2 0.96 s3 0.82 | track 0.0043 lag 0 img 9.31
+19:05:33 arm 13 week 8: success s1 0.98 s2 0.98 s3 0.98 | track 0.0049 lag 0 img 6.12
+19:07:33 arm 13 attribution done
+19:07:59 arm 14 week 0: success s1 0.98 s2 0.98 s3 0.98 | track 0.0036 lag 0 img 0.00
+19:08:25 arm 14 week 1: success s1 1.00 s2 1.00 s3 0.99 | track 0.0037 lag 0 img 3.11
+19:08:51 arm 14 week 2: success s1 0.97 s2 0.99 s3 0.98 | track 0.0038 lag 0 img 6.15
+19:09:17 arm 14 week 3: success s1 0.90 s2 0.94 s3 0.87 | track 0.0038 lag 0 img 6.02
+19:09:43 arm 14 week 4: success s1 0.02 s2 0.03 s3 0.04 | track 0.0038 lag 1 img 8.89
+19:10:10 arm 14 week 5: success s1 0.01 s2 0.02 s3 0.01 | track 0.0038 lag 1 img 13.48
+19:10:36 arm 14 week 6: success s1 0.00 s2 0.02 s3 0.00 | track 0.0039 lag 1 img 12.91
+19:11:02 arm 14 week 7: success s1 0.02 s2 0.03 s3 0.03 | track 0.0039 lag 1 img 9.71
+19:11:29 arm 14 week 8: success s1 0.02 s2 0.04 s3 0.03 | track 0.0040 lag 1 img 8.55
+19:13:32 arm 14 attribution done
+19:13:58 arm 15 week 0: success s1 0.98 s2 0.99 s3 0.99 | track 0.0036 lag 0 img 0.00
+19:14:25 arm 15 week 1: success s1 0.36 s2 0.71 s3 0.66 | track 0.0037 lag 0 img 1.98
+19:14:51 arm 15 week 2: success s1 0.46 s2 0.52 s3 0.65 | track 0.0038 lag 0 img 11.24
+19:15:18 arm 15 week 3: success s1 0.30 s2 0.55 s3 0.48 | track 0.0038 lag 0 img 6.10
+19:15:44 arm 15 week 4: success s1 0.29 s2 0.51 s3 0.41 | track 0.0038 lag 0 img 2.29
+19:16:11 arm 15 week 5: success s1 0.20 s2 0.45 s3 0.28 | track 0.0039 lag 0 img 6.97
+19:16:38 arm 15 week 6: success s1 0.04 s2 0.04 s3 0.03 | track 0.0038 lag 1 img 10.98
+19:17:05 arm 15 week 7: success s1 0.06 s2 0.04 s3 0.04 | track 0.0039 lag 1 img 5.24
+19:17:33 arm 15 week 8: success s1 0.08 s2 0.05 s3 0.04 | track 0.0040 lag 1 img 5.82
+19:19:39 arm 15 attribution done
+19:20:05 arm 16 week 0: success s1 0.99 s2 1.00 s3 0.99 | track 0.0036 lag 0 img 0.00
+19:20:31 arm 16 week 1: success s1 0.97 s2 0.96 s3 0.93 | track 0.0036 lag 0 img 7.73
+19:20:58 arm 16 week 2: success s1 0.79 s2 0.91 s3 0.62 | track 0.0037 lag 0 img 9.68
+19:21:24 arm 16 week 3: success s1 0.90 s2 0.93 s3 0.75 | track 0.0037 lag 0 img 7.89
+19:21:51 arm 16 week 4: success s1 0.03 s2 0.05 s3 0.04 | track 0.0037 lag 1 img 2.07
+19:22:18 arm 16 week 5: success s1 0.04 s2 0.04 s3 0.02 | track 0.0038 lag 1 img 4.71
+19:22:44 arm 16 week 6: success s1 0.02 s2 0.03 s3 0.04 | track 0.0038 lag 1 img 2.43
+19:23:11 arm 16 week 7: success s1 0.02 s2 0.03 s3 0.02 | track 0.0038 lag 1 img 6.24
+19:23:38 arm 16 week 8: success s1 0.04 s2 0.00 s3 0.04 | track 0.0039 lag 1 img 3.33
+19:25:42 arm 16 attribution done
+19:26:07 arm 17 week 0: success s1 0.99 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+19:26:33 arm 17 week 1: success s1 0.99 s2 0.99 s3 0.99 | track 0.0037 lag 0 img 1.88
+19:27:00 arm 17 week 2: success s1 0.03 s2 0.06 s3 0.04 | track 0.0037 lag 1 img 4.20
+19:27:27 arm 17 week 3: success s1 0.02 s2 0.03 s3 0.04 | track 0.0038 lag 1 img 2.01
+19:27:53 arm 17 week 4: success s1 0.02 s2 0.02 s3 0.02 | track 0.0038 lag 1 img 6.27
+19:28:20 arm 17 week 5: success s1 0.00 s2 0.02 s3 0.02 | track 0.0039 lag 1 img 11.05
+19:28:47 arm 17 week 6: success s1 0.00 s2 0.01 s3 0.00 | track 0.0040 lag 1 img 14.22
+19:29:13 arm 17 week 7: success s1 0.01 s2 0.01 s3 0.01 | track 0.0043 lag 1 img 13.39
+19:29:40 arm 17 week 8: success s1 0.00 s2 0.04 s3 0.01 | track 0.0061 lag 1 img 14.34
+19:31:42 arm 17 attribution done
+19:32:08 arm 18 week 0: success s1 0.99 s2 0.99 s3 0.99 | track 0.0036 lag 0 img 0.00
+19:32:33 arm 18 week 1: success s1 0.98 s2 1.00 s3 0.98 | track 0.0037 lag 0 img 2.29
+19:32:59 arm 18 week 2: success s1 0.94 s2 0.97 s3 0.96 | track 0.0038 lag 0 img 5.93
+19:33:25 arm 18 week 3: success s1 0.97 s2 0.99 s3 0.98 | track 0.0038 lag 0 img 4.01
+19:33:51 arm 18 week 4: success s1 0.96 s2 0.99 s3 0.99 | track 0.0039 lag 0 img 3.68
+19:34:17 arm 18 week 5: success s1 0.98 s2 0.99 s3 1.00 | track 0.0039 lag 0 img 3.39
+19:34:43 arm 18 week 6: success s1 0.97 s2 0.96 s3 0.98 | track 0.0040 lag 0 img 6.06
+19:35:09 arm 18 week 7: success s1 0.98 s2 1.00 s3 0.99 | track 0.0041 lag 0 img 4.27
+19:35:34 arm 18 week 8: success s1 0.96 s2 0.99 s3 0.98 | track 0.0043 lag 0 img 7.02
+19:37:34 arm 18 attribution done
+19:38:00 arm 19 week 0: success s1 0.99 s2 1.00 s3 1.00 | track 0.0036 lag 0 img 0.00
+19:38:26 arm 19 week 1: success s1 0.96 s2 1.00 s3 0.98 | track 0.0037 lag 0 img 5.06
+19:38:52 arm 19 week 2: success s1 0.76 s2 0.89 s3 0.81 | track 0.0037 lag 0 img 4.49
+19:39:18 arm 19 week 3: success s1 0.50 s2 0.72 s3 0.60 | track 0.0038 lag 0 img 5.47
+19:39:44 arm 19 week 4: success s1 0.29 s2 0.71 s3 0.43 | track 0.0038 lag 0 img 8.90
+19:40:10 arm 19 week 5: success s1 0.41 s2 0.70 s3 0.48 | track 0.0038 lag 0 img 6.62
+19:40:36 arm 19 week 6: success s1 0.68 s2 0.84 s3 0.69 | track 0.0039 lag 0 img 5.26
+19:41:02 arm 19 week 7: success s1 0.42 s2 0.62 s3 0.49 | track 0.0039 lag 0 img 8.94
+19:41:28 arm 19 week 8: success s1 0.02 s2 0.02 s3 0.06 | track 0.0039 lag 1 img 13.77
+19:43:32 arm 19 attribution done

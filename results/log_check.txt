@@ -1,0 +1,3 @@
+17:12:30 policy s1: Squint env success 0.998 (once 0.998), aged env week 0 0.990 (once 0.990)
+17:12:58 policy s2: Squint env success 0.998 (once 0.998), aged env week 0 0.994 (once 0.996)
+17:13:26 policy s3: Squint env success 0.996 (once 0.996), aged env week 0 0.990 (once 0.992)

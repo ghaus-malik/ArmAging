@@ -1,0 +1,44 @@
+{
+ "s1": {
+  "squint_env": {
+   "success": 0.998046875,
+   "success_once": 0.998046875,
+   "n": 512,
+   "tracking_error": 0.0
+  },
+  "aged_env_week0": {
+   "success": 0.990234375,
+   "success_once": 0.990234375,
+   "n": 512,
+   "tracking_error": 0.017575884237885475
+  }
+ },
+ "s2": {
+  "squint_env": {
+   "success": 0.998046875,
+   "success_once": 0.998046875,
+   "n": 512,
+   "tracking_error": 0.0
+  },
+  "aged_env_week0": {
+   "success": 0.994140625,
+   "success_once": 0.99609375,
+   "n": 512,
+   "tracking_error": 0.016367750242352486
+  }
+ },
+ "s3": {
+  "squint_env": {
+   "success": 0.99609375,
+   "success_once": 0.99609375,
+   "n": 512,
+   "tracking_error": 0.0
+  },
+  "aged_env_week0": {
+   "success": 0.990234375,
+   "success_once": 0.9921875,
+   "n": 512,
+   "tracking_error": 0.016423461958765984
+  }
+ }
+}

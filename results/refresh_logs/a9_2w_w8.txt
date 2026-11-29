@@ -1,0 +1,98 @@
+2026-11-27 22:56:24,139 [tensordict][INFO] Setting up CudaGraphModule with stream <torch.cuda.Stream device=cuda:0 cuda_stream=0x5b472f2fdf80> on device None.
+2026-11-27 22:56:24,139 [tensordict][INFO] Setting up CudaGraphModule with stream <torch.cuda.Stream device=cuda:0 cuda_stream=0x5b472f399160> on device None.
+Saving eval trajectories/videos to runs/refresh_a9_2w_w8/videos
+Running training
+Loaded checkpoint from ~/p02/ArmAging/checkpoints/refresh/a9_2w_w6.pt at step 100352
+-----------------------
+Args(exp_name='refresh_a9_2w_w8', agent_name='squint', seed=1, torch_deterministic=True, cuda=True, track=False, wandb_entity=None, wandb_project_name='maniskill-so101', wandb_group='SQUINT', capture_video=True, save_trajectory=False, save_model=True, evaluate=False, checkpoint='~/p02/ArmAging/checkpoints/refresh/a9_2w_w6.pt', env_id='SO101LiftCubeAged-v1', env_domain_randomization=True, num_envs=1024, num_eval_envs=16, partial_reset=False, eval_partial_reset=False, reconfiguration_freq=None, eval_reconfiguration_freq=1, eval_freq=100000, save_train_video_freq=None, control_mode=None, obs_mode='rgb+segmentation', render_mode='all', render_size=128, image_size=16, apply_jitter=True, total_timesteps=100000, buffer_size=1000000, batch_size=512, num_updates=256, learning_starts=5000, policy_lr=0.0003, q_lr=0.0003, alpha_lr=0.0003, policy_frequency=4, target_network_frequency=1, alpha=0.2, autotune=True, bootstrap_at_done='always', gamma=0.9, tau=0.01, num_q=2, num_atoms=101, v_min=-20.0, v_max=20.0, compile=True, cudagraphs=True, num_total_iterations=97)
+-----------------------
+Squint
+-----------------------
+CNNEncoder(
+  (conv): Sequential(
+    (0): Conv2d(3, 32, kernel_size=(4, 4), stride=(2, 2))
+    (1): ReLU()
+    (2): Conv2d(32, 64, kernel_size=(4, 4), stride=(1, 1))
+    (3): ReLU()
+    (4): Flatten(start_dim=1, end_dim=-1)
+  )
+)
+Actor(
+  (proj): Projection(
+    (rgb_proj): Sequential(
+      (0): Linear(in_features=1024, out_features=50, bias=True)
+      (1): LayerNorm((50,), eps=1e-05, elementwise_affine=True)
+      (2): Tanh()
+    )
+    (state_proj): Sequential(
+      (0): Linear(in_features=12, out_features=256, bias=True)
+      (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (2): ReLU()
+    )
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=306, out_features=256, bias=True)
+    (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (2): ReLU()
+    (3): Linear(in_features=256, out_features=256, bias=True)
+    (4): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (5): ReLU()
+    (6): Linear(in_features=256, out_features=256, bias=True)
+    (7): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (8): ReLU()
+  )
+  (fc_mean): Linear(in_features=256, out_features=6, bias=True)
+  (fc_logstd): Linear(in_features=256, out_features=6, bias=True)
+)
+Critic(
+  (proj): Projection(
+  (rgb_proj): Sequential(
+    (0): Linear(in_features=1024, out_features=50, bias=True)
+    (1): LayerNorm((50,), eps=1e-05, elementwise_affine=True)
+    (2): Tanh()
+  )
+  (state_proj): Sequential(
+    (0): Linear(in_features=12, out_features=256, bias=True)
+    (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (2): ReLU()
+  )
+)
+  (q0): Sequential(
+  (0): Linear(in_features=312, out_features=512, bias=True)
+  (1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (2): ReLU()
+  (3): Linear(in_features=512, out_features=512, bias=True)
+  (4): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (5): ReLU()
+  (6): Linear(in_features=512, out_features=512, bias=True)
+  (7): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (8): ReLU()
+  (9): Linear(in_features=512, out_features=101, bias=True)
+)
+  (q1): Sequential(
+  (0): Linear(in_features=312, out_features=512, bias=True)
+  (1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (2): ReLU()
+  (3): Linear(in_features=512, out_features=512, bias=True)
+  (4): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (5): ReLU()
+  (6): Linear(in_features=512, out_features=512, bias=True)
+  (7): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (8): ReLU()
+  (9): Linear(in_features=512, out_features=101, bias=True)
+)
+)
+Task: SO101LiftCubeAged-v1, Control mode: pd_joint_target_delta_pos
+Observations: (16, 16, 3), State: 12, Actions: 6
+Buffer memory required: 0.16 GB
+Device: cuda
+-----------------------
+steps:   0%|          | 0/100000 [00:00<?, ?it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   0%|          | 0/100000 [00:03<?, ?it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   1%|          | 1024/100000 [00:03<06:06, 270.23it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   2%|▏         | 2048/100000 [00:03<02:36, 627.75it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   3%|▎         | 3072/100000 [00:04<01:29, 1087.35it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   4%|▍         | 4096/100000 [00:04<00:57, 1656.97it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   5%|▌         | 5120/100000 [00:04<00:40, 2329.95it/s]2026-11-27 22:56:34,700 [tensordict][INFO] Registering CUDA graph...
+2026-11-27 22:56:34,957 [tensordict][INFO] CUDA graph successfully registered.
+2026-11-27 22:56:34,959 [tensordict][INFO] Registering CUDA graph...
+2026-11-27 22:56:35,181 [tensordict][INFO] CUDA graph successfully registered.
+success_at_end: 0.94, success_once: 0.94, return: 34.52:   6%|▌         | 6144/100000 [00:10<03:35, 435.62it/s] success_at_end: 0.94, success_once: 0.94, return: 34.52:   7%|▋         | 7168/100000 [00:10<02:33, 605.72it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   8%|▊         | 8192/100000 [00:11<01:52, 813.55it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:   9%|▉         | 9216/100000 [00:11<01:26, 1055.45it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  10%|█         | 10240/100000 [00:11<01:07, 1322.71it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  11%|█▏        | 11264/100000 [00:12<00:55, 1599.86it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  12%|█▏        | 12288/100000 [00:12<00:46, 1869.87it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  13%|█▎        | 13312/100000 [00:12<00:40, 2116.60it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  14%|█▍        | 14336/100000 [00:13<00:36, 2330.34it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  15%|█▌        | 15360/100000 [00:13<00:33, 2507.27it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  16%|█▋        | 16384/100000 [00:13<00:31, 2647.65it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  17%|█▋        | 17408/100000 [00:14<00:30, 2750.32it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  18%|█▊        | 18432/100000 [00:14<00:28, 2814.21it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  19%|█▉        | 19456/100000 [00:14<00:28, 2853.65it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  20%|██        | 20480/100000 [00:15<00:27, 2889.48it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  22%|██▏       | 21504/100000 [00:15<00:26, 2918.11it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  23%|██▎       | 22528/100000 [00:15<00:26, 2936.17it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  24%|██▎       | 23552/100000 [00:16<00:25, 2940.57it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  25%|██▍       | 24576/100000 [00:16<00:25, 2935.70it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  26%|██▌       | 25600/100000 [00:16<00:25, 2934.16it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  27%|██▋       | 26624/100000 [00:17<00:24, 2935.50it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  28%|██▊       | 27648/100000 [00:17<00:24, 2943.82it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  29%|██▊       | 28672/100000 [00:17<00:24, 2953.38it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  30%|██▉       | 29696/100000 [00:18<00:23, 2962.04it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  31%|███       | 30720/100000 [00:18<00:23, 2966.82it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  32%|███▏      | 31744/100000 [00:18<00:23, 2965.96it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  33%|███▎      | 32768/100000 [00:19<00:22, 2966.29it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  34%|███▍      | 33792/100000 [00:19<00:22, 2963.76it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  35%|███▍      | 34816/100000 [00:19<00:22, 2962.07it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  36%|███▌      | 35840/100000 [00:20<00:21, 2959.71it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  37%|███▋      | 36864/100000 [00:20<00:21, 2951.04it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  38%|███▊      | 37888/100000 [00:20<00:21, 2941.06it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  39%|███▉      | 38912/100000 [00:21<00:20, 2942.13it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  40%|███▉      | 39936/100000 [00:21<00:20, 2946.28it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  41%|████      | 40960/100000 [00:21<00:20, 2946.06it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  42%|████▏     | 41984/100000 [00:22<00:19, 2945.51it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  43%|████▎     | 43008/100000 [00:22<00:19, 2943.34it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  44%|████▍     | 44032/100000 [00:23<00:18, 2954.85it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  45%|████▌     | 45056/100000 [00:23<00:18, 2966.36it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  46%|████▌     | 46080/100000 [00:23<00:18, 2973.47it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  47%|████▋     | 47104/100000 [00:24<00:17, 2983.94it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  48%|████▊     | 48128/100000 [00:24<00:17, 2999.99it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  49%|████▉     | 49152/100000 [00:24<00:16, 3011.62it/s]success_at_end: 0.94, success_once: 0.94, return: 34.52:  50%|█████     | 50176/100000 [00:25<00:16, 3013.39it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  50%|█████     | 50176/100000 [00:25<00:16, 3013.39it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  51%|█████     | 51200/100000 [00:25<00:19, 2461.63it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  52%|█████▏    | 52224/100000 [00:26<00:18, 2533.25it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  53%|█████▎    | 53248/100000 [00:26<00:17, 2682.89it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  54%|█████▍    | 54272/100000 [00:26<00:16, 2790.41it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  55%|█████▌    | 55296/100000 [00:27<00:15, 2863.49it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  56%|█████▋    | 56320/100000 [00:27<00:14, 2914.53it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  57%|█████▋    | 57344/100000 [00:27<00:14, 2951.47it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  58%|█████▊    | 58368/100000 [00:28<00:13, 2977.49it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  59%|█████▉    | 59392/100000 [00:28<00:13, 2994.31it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  60%|██████    | 60416/100000 [00:28<00:13, 3003.50it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  61%|██████▏   | 61440/100000 [00:29<00:12, 3007.55it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  62%|██████▏   | 62464/100000 [00:29<00:12, 3010.97it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  63%|██████▎   | 63488/100000 [00:29<00:12, 3013.77it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  65%|██████▍   | 64512/100000 [00:30<00:11, 3014.66it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  66%|██████▌   | 65536/100000 [00:30<00:11, 3001.53it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  67%|██████▋   | 66560/100000 [00:30<00:11, 2980.39it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  68%|██████▊   | 67584/100000 [00:31<00:10, 2961.57it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  69%|██████▊   | 68608/100000 [00:31<00:10, 2957.66it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  70%|██████▉   | 69632/100000 [00:31<00:10, 2958.10it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  71%|███████   | 70656/100000 [00:32<00:09, 2964.47it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  72%|███████▏  | 71680/100000 [00:32<00:09, 2967.26it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  73%|███████▎  | 72704/100000 [00:32<00:09, 2961.24it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  74%|███████▎  | 73728/100000 [00:33<00:08, 2953.29it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  75%|███████▍  | 74752/100000 [00:33<00:08, 2942.04it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  76%|███████▌  | 75776/100000 [00:33<00:08, 2945.63it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  77%|███████▋  | 76800/100000 [00:34<00:07, 2946.43it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  78%|███████▊  | 77824/100000 [00:34<00:07, 2940.28it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  79%|███████▉  | 78848/100000 [00:34<00:07, 2947.32it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  80%|███████▉  | 79872/100000 [00:35<00:06, 2952.71it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  81%|████████  | 80896/100000 [00:35<00:06, 2947.17it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  82%|████████▏ | 81920/100000 [00:35<00:06, 2948.82it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  83%|████████▎ | 82944/100000 [00:36<00:05, 2958.17it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  84%|████████▍ | 83968/100000 [00:36<00:05, 2961.53it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  85%|████████▍ | 84992/100000 [00:37<00:05, 2953.26it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  86%|████████▌ | 86016/100000 [00:37<00:04, 2943.62it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  87%|████████▋ | 87040/100000 [00:37<00:04, 2937.85it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  88%|████████▊ | 88064/100000 [00:38<00:04, 2929.42it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  89%|████████▉ | 89088/100000 [00:38<00:03, 2931.95it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  90%|█████████ | 90112/100000 [00:38<00:03, 2933.46it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  91%|█████████ | 91136/100000 [00:39<00:03, 2932.93it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  92%|█████████▏| 92160/100000 [00:39<00:02, 2923.60it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  93%|█████████▎| 93184/100000 [00:39<00:02, 2917.15it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  94%|█████████▍| 94208/100000 [00:40<00:01, 2919.47it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  95%|█████████▌| 95232/100000 [00:40<00:01, 2931.29it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  96%|█████████▋| 96256/100000 [00:40<00:01, 2940.52it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  97%|█████████▋| 97280/100000 [00:41<00:00, 2944.47it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  98%|█████████▊| 98304/100000 [00:41<00:00, 2947.06it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53):  99%|█████████▉| 99328/100000 [00:41<00:00, 2949.69it/s] 2136.3409 sps, global_step=50176, episodic_return= 27.24 (max= 38.53): : 100352it [00:42, 2952.41it/s]                         success_at_end: 1.00, success_once: 1.00, return: 38.62: : 100352it [00:45, 2952.41it/s]               success_at_end: 1.00, success_once: 1.00, return: 38.62: : 101376it [00:45, 790.47it/s] Step 0: model checkpoint saved to ~/p02/squint/runs/refresh_a9_2w_w8/ckpt.pt
+Step 100352: model checkpoint saved to ~/p02/squint/runs/refresh_a9_2w_w8/ckpt.pt
+Finishing logger...
+Starting cleanup...
+Cleanup complete. Exiting.

@@ -1,0 +1,8 @@
+/checkpoints/
+/runs/
+/logs/
+/data/
+__pycache__/
+*.pyc
+*.pt
+.DS_Store

@@ -1,0 +1,5 @@
+{
+ "image_threshold": 2.9735515117645264,
+ "noise_floor": 0.0,
+ "rule": "image change of a 2 mm / 2 deg camera drift"
+}
